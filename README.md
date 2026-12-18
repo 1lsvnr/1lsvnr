@@ -6,7 +6,7 @@
     <td align="center" width="50%">
       <h3> 𓏼 ᥲrᥱ᥉</h3>
       <br>
-      𐓣𝖾𝗋ᑯ &nbsp; 蝠 &nbsp;
+      𐓣𝖾𝗋ᑯ &nbsp; 愛 &nbsp;
       <a href="https://pronouns.cc/@1lsvnr">prn</a>
       <br><br>
       <a href="https://rentry.co/ypkodiiu">rentry</a>
