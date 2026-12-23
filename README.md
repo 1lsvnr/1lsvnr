@@ -4,7 +4,7 @@
 
 <br><br> 
 ⠀ ⠀⠀⠀⠀<p align="center">
-  ♡　<a href="https://rentry.co/ypkodiiu">rentry</a> 
+  ♡　<a href="https://rentry.co/alxmort">rentry</a> 
 </p> 
 <p>　
 </p>
