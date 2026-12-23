@@ -9,7 +9,7 @@
 </p>
 
 <p>
-𐓣𝖾𝗋ᑯ &nbsp; 愛 &nbsp;
+⠀⠀ ⠀𐓣𝖾𝗋ᑯ &nbsp; 愛 &nbsp;
 </p>
 
 <br>
