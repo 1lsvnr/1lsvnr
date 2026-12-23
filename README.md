@@ -4,8 +4,8 @@
 
 <br><br> 
 ⠀ ⠀⠀⠀⠀<p align="center">
-  ♡　<a href="YOUR_RENTRY_URL">rentry</a> 
-</p> ㅤ𓎐ㅤㅤㅤㅤ
+  ♡　<a href="YOUR_RENTRY_URL">rentry</a> ㅤ𓎐ㅤㅤㅤㅤ
+</p> 
 <p>　
 </p>
 
