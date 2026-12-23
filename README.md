@@ -14,6 +14,6 @@
 
 <br>
 
-♡　https://pronouns.cc/@1lsvnr 　.
+♡　 <a href="https://pronouns.cc/@1lsvnr">prn</a> 　.
 
 </div>
