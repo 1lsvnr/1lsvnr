@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="YOUR_IMAGE_URL" width="650">
+<img src="IMG_3105.jpg" width="650">
 
 <br><br>
 
