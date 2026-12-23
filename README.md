@@ -9,7 +9,7 @@
 </p>
 
 <p>
-  <b>he / him</b>
+  <b>he / any</b>
 </p>
 
 <br>
