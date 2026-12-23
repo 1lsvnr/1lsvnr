@@ -1,31 +1,19 @@
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="Untitled199_20261201220745.png" width="180">
-    </td>
-    <td align="center" width="50%">
-      <h3> 𓏼 ᥲrᥱ᥉</h3>
-      <br>
-      𐓣𝖾𝗋ᑯ &nbsp; 愛 &nbsp;
-      <a href="https://pronouns.cc/@1lsvnr">prn</a>
-      <br><br>
-      <a href="https://rentry.co/ypkodiiu">rentry</a>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
+<img src="YOUR_IMAGE_URL" width="650">
 
-<!--
-**1lsvnr/1lsvnr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br><br>
 
-Here are some ideas to get you started:
+<p>
+  '　 <b>leon</b>　εs
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <b>he / him</b>
+</p>
+
+<br>
+
+♡　https://pronouns.cc/@1lsvnr 　.
+
+</div>
