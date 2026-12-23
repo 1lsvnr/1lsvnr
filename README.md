@@ -9,7 +9,7 @@
 </p>
 
 <p>
-  <b>he / any</b>
+'  <b>he / any</b> εs
 </p>
 
 <br>
