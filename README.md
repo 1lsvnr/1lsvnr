@@ -3,8 +3,8 @@
 <img src="IMG_3105.jpg" width="650">
 
 <br><br> 
-⠀ ⠀♡⠀⠀⠀<p align="center">
-  ♡　<a href="YOUR_RENTRY_URL">rentry</a> ⌂
+⠀ ⠀⠀⠀⠀<p align="center">
+  ♡　<a href="YOUR_RENTRY_URL">rentry</a> 
 </p> ㅤ𓎐ㅤㅤㅤㅤ
 <p>　
 </p>
